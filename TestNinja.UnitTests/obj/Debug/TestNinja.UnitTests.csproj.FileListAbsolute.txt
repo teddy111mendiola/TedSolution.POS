@@ -1,0 +1,11 @@
+D:\TedSolution Restaurant POS\TedSolutionPOS\TestNinja.UnitTests\bin\Debug\TestNinja.UnitTests.dll
+D:\TedSolution Restaurant POS\TedSolutionPOS\TestNinja.UnitTests\bin\Debug\TestNinja.UnitTests.pdb
+D:\TedSolution Restaurant POS\TedSolutionPOS\TestNinja.UnitTests\bin\Debug\TedSolutionBLL.dll
+D:\TedSolution Restaurant POS\TedSolutionPOS\TestNinja.UnitTests\bin\Debug\TedSolutionDAL.dll
+D:\TedSolution Restaurant POS\TedSolutionPOS\TestNinja.UnitTests\bin\Debug\TedSolutionBOL.dll
+D:\TedSolution Restaurant POS\TedSolutionPOS\TestNinja.UnitTests\bin\Debug\TedSolutionBLL.pdb
+D:\TedSolution Restaurant POS\TedSolutionPOS\TestNinja.UnitTests\bin\Debug\TedSolutionDAL.pdb
+D:\TedSolution Restaurant POS\TedSolutionPOS\TestNinja.UnitTests\bin\Debug\TedSolutionBOL.pdb
+D:\TedSolution Restaurant POS\TedSolutionPOS\TestNinja.UnitTests\obj\Debug\TestNinja.UnitTests.csprojResolveAssemblyReference.cache
+D:\TedSolution Restaurant POS\TedSolutionPOS\TestNinja.UnitTests\obj\Debug\TestNinja.UnitTests.dll
+D:\TedSolution Restaurant POS\TedSolutionPOS\TestNinja.UnitTests\obj\Debug\TestNinja.UnitTests.pdb

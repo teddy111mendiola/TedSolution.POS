@@ -1,0 +1,213 @@
+C:\WEB_M3\Sample Program\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionPOS.exe.config
+C:\WEB_M3\Sample Program\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionPOS.exe
+C:\WEB_M3\Sample Program\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionPOS.pdb
+C:\WEB_M3\Sample Program\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.csprojResolveAssemblyReference.cache
+C:\WEB_M3\Sample Program\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMain.resources
+C:\WEB_M3\Sample Program\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.Properties.Resources.resources
+C:\WEB_M3\Sample Program\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.csproj.GenerateResource.Cache
+C:\WEB_M3\Sample Program\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.exe
+C:\WEB_M3\Sample Program\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.pdb
+C:\WEB_M3\Sample Program\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmSettings.resources
+C:\WEB_M3\Sample Program\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.Transactions.frmPOS.resources
+C:\WEB_M3\Sample Program\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.Transactions.frmAccessCode.resources
+C:\WEB_M3\Sample Program\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmUsers.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionPOS.exe.config
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionPOS.exe
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionPOS.pdb
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionBLL.dll
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionBOL.dll
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionDAL.dll
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionBLL.pdb
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionBOL.pdb
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionDAL.pdb
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.csprojResolveAssemblyReference.cache
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmAccessCode.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmAdvertisements.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmBanks.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCashDenominations.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCashDenominationTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCustomers.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCustomerTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmDepartments.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmDiscounts.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmDiscountTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMain.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMenuCategories.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMenuItems.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMenuItemTopLevels.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMenuNotes.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmOrderStatus.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmOrderTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPaymentTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPositions.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPromos.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmReceipts.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmReceiptTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmRoles.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmServiceCharges.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmServiceChargeTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmStore.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmStoreStations.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmStoreTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmTableSets.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmTableSetTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmTaxes.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmTaxType.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmTerminals.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmUserRoles.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmSettings.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmUsers.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.Properties.Resources.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.csproj.GenerateResource.Cache
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.exe
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.pdb
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCashierIN.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.FrmCashierOUT.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPrintReceipt.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCashTender.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmAmount.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS_OrderType.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS_TableSet.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmOrderFinishDetails.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.FrmPOS_Quantity.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS_ServiceCharge.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS_Discount.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\bin\Debug\PreEmptive.Attributes.dll
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\bin\Debug\PreEmptive.Attributes.xml
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMain_Recall.resources
+C:\Laguna Kitchen\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS_Recall.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionPOS.exe.config
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.exe
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.pdb
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionPOS.exe
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionPOS.pdb
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\bin\Debug\PreEmptive.Attributes.dll
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionBLL.dll
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionBOL.dll
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionDAL.dll
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\bin\Debug\PreEmptive.Attributes.xml
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionBLL.pdb
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionBOL.pdb
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionDAL.pdb
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmAccessCode.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmAmount.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCashierIN.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.FrmCashierOUT.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCashTender.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMain_Recall.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmOrderFinishDetails.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS_Discount.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS_OrderType.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.FrmPOS_Quantity.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS_ServiceCharge.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS_TableSet.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPrintReceipt.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmAdvertisements.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmBanks.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCashDenominations.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCashDenominationTypes.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCustomers.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCustomerTypes.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmDepartments.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmDiscounts.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmDiscountTypes.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMain.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMenuCategories.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMenuItems.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMenuItemTopLevels.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMenuNotes.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmOrderStatus.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmOrderTypes.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPaymentTypes.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPositions.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPromos.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmReceipts.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmReceiptTypes.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmRoles.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmServiceCharges.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmServiceChargeTypes.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmStore.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmStoreStations.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmStoreTypes.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmTableSets.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmTableSetTypes.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmTaxes.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmTaxType.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmTerminals.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmUserRoles.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmSettings.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmUsers.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.Properties.Resources.resources
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.csproj.GenerateResource.Cache
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS_Void.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionPOS.exe.config
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.exe
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.pdb
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionPOS.exe
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionPOS.pdb
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\bin\Debug\PreEmptive.Attributes.dll
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionBLL.dll
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionBOL.dll
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionDAL.dll
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\bin\Debug\PreEmptive.Attributes.xml
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionBLL.pdb
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionBOL.pdb
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\bin\Debug\TedSolutionDAL.pdb
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.csprojResolveAssemblyReference.cache
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmAccessCode.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmAmount.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCashierIN.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.FrmCashierOUT.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCashTender.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMain_Recall.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmOrderFinishDetails.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS_Discount.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS_OrderType.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.FrmPOS_Quantity.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS_ServiceCharge.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS_TableSet.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPOS_Void.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPrintReceipt.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmAdvertisements.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmBanks.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCashDenominations.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCashDenominationTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCustomers.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmCustomerTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmDepartments.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmDiscounts.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmDiscountTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMain.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMenuCategories.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMenuItems.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMenuItemTopLevels.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmMenuNotes.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmOrderStatus.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmOrderTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPaymentTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPositions.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmPromos.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmReceipts.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmReceiptTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmRoles.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmServiceCharges.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmServiceChargeTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmStore.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmStoreStations.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmStoreTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmTableSets.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmTableSetTypes.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmTaxes.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmTaxType.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmTerminals.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmUserRoles.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmSettings.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.frmUsers.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.Properties.Resources.resources
+C:\Laguna Kitchen\TedSolutionPOS_2019-12-22_0345AM\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.csproj.GenerateResource.Cache
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.csproj.AssemblyReference.cache
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.csproj.CoreCompileInputs.cache
+D:\TedSolution Restaurant POS\TedSolutionPOS\TedSolutionPOS\obj\Debug\TedSolutionPOS.csproj.CopyComplete

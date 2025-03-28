@@ -1,0 +1,56 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TedSolutionPOS", "TedSolutionPOS\TedSolutionPOS.csproj", "{A9EF35A1-D57E-4067-A122-7F08587B98F8}"
+	ProjectSection(ProjectDependencies) = postProject
+		{DC13AB0D-B81B-46AE-B9BF-31E28174B11D} = {DC13AB0D-B81B-46AE-B9BF-31E28174B11D}
+		{7031EF1A-21DC-4095-8B70-12235A662C01} = {7031EF1A-21DC-4095-8B70-12235A662C01}
+		{EABC8593-702A-4B22-A9B9-5DBE87260E32} = {EABC8593-702A-4B22-A9B9-5DBE87260E32}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TedSolutionBLL", "TedSolutionBLL\TedSolutionBLL.csproj", "{EABC8593-702A-4B22-A9B9-5DBE87260E32}"
+	ProjectSection(ProjectDependencies) = postProject
+		{DC13AB0D-B81B-46AE-B9BF-31E28174B11D} = {DC13AB0D-B81B-46AE-B9BF-31E28174B11D}
+		{7031EF1A-21DC-4095-8B70-12235A662C01} = {7031EF1A-21DC-4095-8B70-12235A662C01}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TedSolutionBOL", "TedSolutionBOL\TedSolutionBOL.csproj", "{7031EF1A-21DC-4095-8B70-12235A662C01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TedSolutionDAL", "TedSolutionDAL\TedSolutionDAL.csproj", "{DC13AB0D-B81B-46AE-B9BF-31E28174B11D}"
+	ProjectSection(ProjectDependencies) = postProject
+		{7031EF1A-21DC-4095-8B70-12235A662C01} = {7031EF1A-21DC-4095-8B70-12235A662C01}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestNinja.UnitTests", "TestNinja.UnitTests\TestNinja.UnitTests.csproj", "{CFB228A8-702A-4FDC-B1FF-F62D2A76A278}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A9EF35A1-D57E-4067-A122-7F08587B98F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9EF35A1-D57E-4067-A122-7F08587B98F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9EF35A1-D57E-4067-A122-7F08587B98F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9EF35A1-D57E-4067-A122-7F08587B98F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EABC8593-702A-4B22-A9B9-5DBE87260E32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EABC8593-702A-4B22-A9B9-5DBE87260E32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EABC8593-702A-4B22-A9B9-5DBE87260E32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EABC8593-702A-4B22-A9B9-5DBE87260E32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7031EF1A-21DC-4095-8B70-12235A662C01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7031EF1A-21DC-4095-8B70-12235A662C01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7031EF1A-21DC-4095-8B70-12235A662C01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7031EF1A-21DC-4095-8B70-12235A662C01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC13AB0D-B81B-46AE-B9BF-31E28174B11D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC13AB0D-B81B-46AE-B9BF-31E28174B11D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC13AB0D-B81B-46AE-B9BF-31E28174B11D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC13AB0D-B81B-46AE-B9BF-31E28174B11D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CFB228A8-702A-4FDC-B1FF-F62D2A76A278}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CFB228A8-702A-4FDC-B1FF-F62D2A76A278}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CFB228A8-702A-4FDC-B1FF-F62D2A76A278}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CFB228A8-702A-4FDC-B1FF-F62D2A76A278}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

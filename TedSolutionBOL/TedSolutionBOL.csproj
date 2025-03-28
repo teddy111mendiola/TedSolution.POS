@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7031EF1A-21DC-4095-8B70-12235A662C01}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TedSolutionBOL</RootNamespace>
+    <AssemblyName>TedSolutionBOL</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="TSPOS_Advertisements.cs" />
+    <Compile Include="TSPOS_Banks.cs" />
+    <Compile Include="TSPOS_CashDenominations.cs" />
+    <Compile Include="TSPOS_CashDenominationTypes.cs" />
+    <Compile Include="TSPOS_CashierINDenominations.cs" />
+    <Compile Include="TSPOS_CashierOUTDenominations.cs" />
+    <Compile Include="TSPOS_Customers.cs" />
+    <Compile Include="TSPOS_CustomerTypes.cs" />
+    <Compile Include="TSPOS_Departments.cs" />
+    <Compile Include="TSPOS_Discounts.cs" />
+    <Compile Include="TSPOS_DiscountTypes.cs" />
+    <Compile Include="TSPOS_MenuCategories.cs" />
+    <Compile Include="TSPOS_MenuItems.cs" />
+    <Compile Include="TSPOS_MenuItemTopLevels.cs" />
+    <Compile Include="TSPOS_MenuNotes.cs" />
+    <Compile Include="TSPOS_OrderDetails.cs" />
+    <Compile Include="TSPOS_OrderPayments.cs" />
+    <Compile Include="TSPOS_OrderRefunds.cs" />
+    <Compile Include="TSPOS_Orders.cs" />
+    <Compile Include="TSPOS_OrderStatus.cs" />
+    <Compile Include="TSPOS_OrderTypes.cs" />
+    <Compile Include="TSPOS_OrderVoids.cs" />
+    <Compile Include="TSPOS_PaymentTypes.cs" />
+    <Compile Include="TSPOS_Positions.cs" />
+    <Compile Include="TSPOS_Promos.cs" />
+    <Compile Include="TSPOS_Receipts.cs" />
+    <Compile Include="TSPOS_ReceiptTypes.cs" />
+    <Compile Include="TSPOS_RegisterCashiers.cs" />
+    <Compile Include="TSPOS_Roles.cs" />
+    <Compile Include="TSPOS_ServiceCharges.cs" />
+    <Compile Include="TSPOS_ServiceChargeTypes.cs" />
+    <Compile Include="TSPOS_Store.cs" />
+    <Compile Include="TSPOS_StoreStations.cs" />
+    <Compile Include="TSPOS_StoreTypes.cs" />
+    <Compile Include="TSPOS_TableSets.cs" />
+    <Compile Include="TSPOS_TableSetTypes.cs" />
+    <Compile Include="TSPOS_Taxes.cs" />
+    <Compile Include="TSPOS_TaxTypes.cs" />
+    <Compile Include="TSPOS_Terminals.cs" />
+    <Compile Include="TSPOS_UserRoles.cs" />
+    <Compile Include="TSPOS_Users.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TSPOS_UserStatus.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
